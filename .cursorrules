@@ -1,0 +1,25 @@
+# Cursor AI Rules — skills-activator
+
+## Skill Selection Protocol
+Before executing ANY task in this project, follow the 7-step skill selection protocol
+defined in skills.md at the root of this project.
+
+Protocol summary:
+1. Decompose the task (intent, domain, sub-tasks, constraints, success criteria)
+2. Search the full skill population (150,000+) for best-fit skills
+3. Score candidates: Task Fit 35%, Coverage 25%, Reliability 15%, Speed 10%, Composability 10%, Cost 5%
+4. Select fewest, most specialized skills with score >= 3.5/5
+5. Run pre-execution checklist (inputs, output format, failure mode)
+6. Execute with full autonomy — no mid-task clarification unless blocking
+7. Validate output vs. success criteria, report skills used, flag gaps
+
+## Project Stack
+- Framework: Next.js 15 (App Router)
+- Language: TypeScript
+- Styling: Tailwind CSS
+- No unnecessary dependencies
+
+## Code Style
+- Prefer editing existing files over creating new ones
+- No comments unless logic is non-obvious
+- Keep changes minimal and focused
